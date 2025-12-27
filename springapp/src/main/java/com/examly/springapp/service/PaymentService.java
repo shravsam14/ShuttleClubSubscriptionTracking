@@ -1,0 +1,8 @@
+package com.examly.springapp.service;
+
+import com.examly.springapp.model.Payment;
+
+public interface PaymentService {
+    Payment savePayment(Payment payment);
+    Payment getPaymentById(Long id);
+}
